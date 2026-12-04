@@ -22,7 +22,7 @@ jobs:
           zip "detach-tab-chrome-${GITHUB_REF_NAME}.zip" dist-chrome/* -r
           zip "detach-tab-firefox-${GITHUB_REF_NAME}.xpi" dist-firefox/* -r
       - name: 'Create Release'
-        uses: 'softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3'
+        uses: 'softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60'
         with:
           prerelease: true
           generate_release_notes: true
