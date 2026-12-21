@@ -15,10 +15,6 @@ updates:
       interval: 'daily'
       time: '00:00'
     groups:
-      ESLint:
-        patterns:
-          - 'typescript-eslint'
-          - '@typescript-eslint/*'
       webpack:
         patterns:
           - 'webpack-*'
