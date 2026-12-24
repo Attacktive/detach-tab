@@ -1,9 +1,9 @@
 import { defineConfig } from 'oxlint';
 
 export default defineConfig({
-	plugins: ['typescript'],
+	plugins: ['oxc', 'typescript'],
 	categories: {
-		correctness: 'off'
+		correctness: 'error'
 	},
 	env: {
 		builtin: true,
